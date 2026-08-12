@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diff-CVaR-RL Playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="hero">
+            <div class="hero-main">
+                <div class="hero-title">
+                    <div class="playground-picker" id="playgroundPicker">
+                        <h1 class="playground-heading">
+                            <button class="playground-btn" id="playgroundMenuBtn" type="button" aria-expanded="false" aria-haspopup="listbox" aria-controls="playgroundMenu">
+                                <span class="playground-caret" id="playgroundCaret" aria-hidden="true"></span>
+                                <span class="playground-method-label" id="playgroundMethodLabel">Diff-CVaR-RL</span>
+                                <span class="playground-suffix">Playground</span>
+                            </button>
+                        </h1>
+                        <div class="playground-menu" id="playgroundMenu" role="listbox" aria-label="Navigation methods">
+                            <button class="playground-option active" type="button" data-playground-method="diff_cvar_rl" aria-selected="true">Diff-CVaR-RL Playground</button>
+                            <button class="playground-option" type="button" data-playground-method="rl" aria-selected="false">RL Playground</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-switches">
+                    <div class="robot-switch" role="tablist" aria-label="Robot dynamics">
+                        <button class="robot-btn" id="singleIntegratorBtn" data-robot-model="single_integrator" role="tab" aria-selected="false">Single Integrator</button>
+                        <button class="robot-btn active" id="unicycleBtn" data-robot-model="unicycle" role="tab" aria-selected="true">Unicycle</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <section class="canvas-card">
+                <div class="canvas-topbar">
+                    <div class="tool-row">
+                        <button class="tool-btn active" id="primaryModeBtn" data-mode="goal">Goal</button>
+                        <button class="tool-btn" id="addModeBtn" data-mode="add">Add Obstacle</button>
+                        <button class="tool-btn" id="removeModeBtn" data-mode="remove">Remove</button>
+                    </div>
+                    <div class="tool-row toolbar-actions">
+                        <button class="tool-btn accent" id="randomizeBtn">Randomize</button>
+                        <button class="tool-btn" id="clearBtn">Clear</button>
+                        <button class="tool-btn" id="pauseBtn">Pause</button>
+                    </div>
+                </div>
+
+                <div class="canvas-stack">
+                    <canvas id="playgroundCanvas" aria-label="Crowd navigation simulation canvas"></canvas>
+                    <div class="failure-overlay" id="failureOverlay" hidden>
+                        <h2 id="failureTitle">Collision</h2>
+                        <p id="failureMessage">Click anywhere to restart.</p>
+                    </div>
+                </div>
+
+                <div class="canvas-footer">
+                    <p id="modeHint" style="display: none;"></p>
+                    <div class="footer-stats">
+                        <span id="obstacleCount">Obstacles: 0</span>
+                        <span id="zoomStatus">Zoom: 1.00x</span>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="sidebar">
+                <section class="panel" id="controllerParamsPanel">
+                    <div class="panel-heading">
+                        <button class="section-toggle" id="controllerParamsToggle" aria-expanded="false">Controller Parameters</button>
+                        <button class="mini-btn" id="resetCameraBtn">Reset Camera</button>
+                    </div>
+                    <div class="panel-body" id="controllerParamsBody" hidden>
+                        <div class="control-group" data-model-panel="single_integrator">
+                            <label class="control">
+                                <span>Goal Gain</span>
+                                <input type="range" id="siGoalGain" min="0.2" max="2.5" step="0.05" value="0.8">
+                                <strong id="siGoalGainValue">0.80</strong>
+                            </label>
+                            <label class="control">
+                                <span>Speed Limit</span>
+                                <input type="range" id="siSpeedLimit" min="0.5" max="1.5" step="0.05" value="1.5">
+                                <strong id="siSpeedLimitValue">1.50 m/s</strong>
+                            </label>
+                        </div>
+                        <div class="control-group" data-model-panel="unicycle" hidden>
+                            <label class="control">
+                                <span>Goal Gain</span>
+                                <input type="range" id="uniGoalGain" min="0.2" max="2.5" step="0.05" value="0.8">
+                                <strong id="uniGoalGainValue">0.80</strong>
+                            </label>
+                            <label class="control">
+                                <span>Speed Limit</span>
+                                <input type="range" id="uniSpeedLimit" min="0.5" max="1.5" step="0.05" value="1.5">
+                                <strong id="uniSpeedLimitValue">1.50 m/s</strong>
+                            </label>
+                            <label class="control">
+                                <span>Turn Gain</span>
+                                <input type="range" id="uniTurnGain" min="0.5" max="5.0" step="0.05" value="2.5">
+                                <strong id="uniTurnGainValue">2.50</strong>
+                            </label>
+                            <label class="control">
+                                <span>Turn Rate Limit</span>
+                                <input type="range" id="uniTurnRateLimit" min="0.2" max="1.57" step="0.01" value="1.57">
+                                <strong id="uniTurnRateLimitValue">1.57 rad/s</strong>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <div class="panel-heading">
+                        <button class="section-toggle" id="envParamsToggle" aria-expanded="false">Env. Parameters</button>
+                    </div>
+                    <div class="panel-body" id="envParamsBody" hidden>
+                        <div class="control-group">
+                            <label class="control">
+                                <span>Obstacle Speed Cap</span>
+                                <input type="range" id="speedCap" min="0.1" max="1.5" step="0.05" value="1.5">
+                                <strong id="speedCapValue">1.50 m/s</strong>
+                            </label>
+                            <label class="control">
+                                <span>Random Obstacle Count</span>
+                                <input type="range" id="randomCount" min="0" max="50" step="1" value="20">
+                                <strong id="randomCountValue">20</strong>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <h2>Diagnostics</h2>
+                    <div class="stats-grid" id="statsGrid"></div>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <script type="module" src="./app/main.js"></script>
+</body>
+</html>

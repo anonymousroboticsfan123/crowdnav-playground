@@ -1,0 +1,7 @@
+[project]
+name = "crowdnav-playground"
+version = "0.1.0"
+description = "Interactive browser playground for JAX GNN + Diff-CVaR crowd navigation"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []

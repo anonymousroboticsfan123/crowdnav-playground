@@ -1,0 +1,568 @@
+{
+  "version": 2,
+  "format": "crowdnav-policy-f32",
+  "binary": "policy.f32.bin",
+  "byteOrder": "little",
+  "alignment": 4,
+  "tensorCount": 44,
+  "elementCount": 86857,
+  "byteLength": 347428,
+  "sha256": "09603c078b41859b73d273814e2af222d4cd295e7b7cbb179017d4cea6330243",
+  "tensors": [
+    {
+      "name": "action_high",
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "byteOffset": 0,
+      "byteLength": 8,
+      "elementCount": 2,
+      "sha256": "11a95feb52f2f0fbc0cbf5f6223e10f9c1f85e02943c09bbac94e605a83f6fb0"
+    },
+    {
+      "name": "action_low",
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "byteOffset": 8,
+      "byteLength": 8,
+      "elementCount": 2,
+      "sha256": "79d72d8d9c041a0c84036ee97a15bb4d87be517564b715604f91ff4c6346b3e1"
+    },
+    {
+      "name": "actor.control_head.0.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "byteOffset": 16,
+      "byteLength": 1024,
+      "elementCount": 256,
+      "sha256": "c0824d4b9ad7f4e349f4ab70f789bdd7acb0e3144b7453c8a27f7c520afa443c"
+    },
+    {
+      "name": "actor.control_head.0.weight",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "float32",
+      "byteOffset": 1040,
+      "byteLength": 262144,
+      "elementCount": 65536,
+      "sha256": "71726fd7bf0b06ebc6e2932fe7975ac6e8a0f3e1c6ed67de99d146e30b7f2a8a"
+    },
+    {
+      "name": "actor.control_head.1.bias",
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "byteOffset": 263184,
+      "byteLength": 8,
+      "elementCount": 2,
+      "sha256": "cbd0fcc538445f62b8fff29791cfa4d852d0d368e2f37a2f837adda78cc9ba09"
+    },
+    {
+      "name": "actor.control_head.1.weight",
+      "shape": [
+        2,
+        256
+      ],
+      "dtype": "float32",
+      "byteOffset": 263192,
+      "byteLength": 2048,
+      "elementCount": 512,
+      "sha256": "72eb9dd56b68ddc39a5ed27aa82832e1cdb72db396d1bcedb97a688217c5971d"
+    },
+    {
+      "name": "actor.fc1.bias",
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "byteOffset": 265240,
+      "byteLength": 1024,
+      "elementCount": 256,
+      "sha256": "8c32642e0ee0a6134dbc5bb7ee1aed66d6a922bdaad1d1652785a810f2fe1d98"
+    },
+    {
+      "name": "actor.fc1.weight",
+      "shape": [
+        256,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 266264,
+      "byteLength": 16384,
+      "elementCount": 4096,
+      "sha256": "d3370f1c071bf87d00dc6257f95dfdfb0f6f02a378a96e3720a4c53ead71a4a6"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi1.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 282648,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "dfb628693e929f6169913121708531acc80274831621ea458288b1fa8ee8c929"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi1.0.weight",
+      "shape": [
+        64,
+        12
+      ],
+      "dtype": "float32",
+      "byteOffset": 282904,
+      "byteLength": 3072,
+      "elementCount": 768,
+      "sha256": "580905fcc8a9fbbb03f5ad9fe54bbdca30ec764cb2e1685c4468785fb1985734"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi1.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 285976,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "71c630f9f811fb5aad037dd19e3156d191a99860e52d15c3df75545a774f5105"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi1.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 286040,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "4abb7792e21cb34a7affbb2c9bcfec4fc8e5b88344b874cd262cde995a5372ba"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi2.0.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 290136,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "c366463859f03da40eeea71dd2dc557cb9e3bd5e9ea48bca6e4a89d617ea419c"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi2.0.weight",
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 290200,
+      "byteLength": 1024,
+      "elementCount": 256,
+      "sha256": "f9483fbdb89adae66f899b3b03b94c90e8e8fbeec5fe9c65fdc507a044a499da"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi2.1.bias",
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "byteOffset": 291224,
+      "byteLength": 4,
+      "elementCount": 1,
+      "sha256": "14442780a5dbc5f2b7fb7157105c53b8bb58985174696b7e57d6bd863dc65246"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi2.1.weight",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 291228,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "9546b4730cabf3b7f5e093766edf9c4e9970747297ef77c466049f66c72f3f01"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi3.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 291292,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "1eb5436b0bbdddf8476e9c5edd0bd1c767571be23bc61fc5f27d3f3324aaf20c"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi3.0.weight",
+      "shape": [
+        64,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 291548,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "da34bedd7544f54be0e84cac1ce16fdb57976dcddcda4be93c0fb8cf5586dfd0"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi3.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 295644,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "5448eba789d7f82d3f258fbe535afe468fcc7635b7d541c0970bcb9c872ac61e"
+    },
+    {
+      "name": "actor.graph_encoder.layers.0.psi3.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 295708,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "78cc4fa6cbfc824fcfd78efcb86323dbace3201a90f896d699fd80c9f97dd7fe"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi1.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 299804,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "016351edccc870cdd62fdc7b48a0463a97629b802525df05edf117c291157cf3"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi1.0.weight",
+      "shape": [
+        64,
+        38
+      ],
+      "dtype": "float32",
+      "byteOffset": 300060,
+      "byteLength": 9728,
+      "elementCount": 2432,
+      "sha256": "fe1ba5aa8e94556cfd16b696422e7e1fae62d86771c2ecf0f85222e941594ccc"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi1.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 309788,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "244695df506750c10ecdad4343064444c225b8712370e40cbe7f5561aa208738"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi1.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 309852,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "10f03b3da99e6155fa572d06300ab805985edafad09ea636241830e52d88f61e"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi2.0.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 313948,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "2197b0976e2c6205f6955795d38da16b54105cba26096ce631a9451c8f35f6d3"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi2.0.weight",
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 314012,
+      "byteLength": 1024,
+      "elementCount": 256,
+      "sha256": "6b5f52b9ac3c5dbc9aa89b8886303edc9097b73394676aa7777579a2123f81c9"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi2.1.bias",
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "byteOffset": 315036,
+      "byteLength": 4,
+      "elementCount": 1,
+      "sha256": "bc35fe954fc62302d3f161181dfb60df6f3b77de40653f343f8ef9cd40549545"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi2.1.weight",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 315040,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "3e4962a7a5f1098418c14a59dc4c02f5a70d476b98702ddfbcdc6a564c6249b1"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi3.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 315104,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "dc89848737a04c1488a5be5d6b6b678bbcc3c144d89ba87cba290b4a39af7a29"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi3.0.weight",
+      "shape": [
+        64,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 315360,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "96693bbe53d23c2f5bbedc1200d8cd87e7b0a1254d5176acb485b054e284c803"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi3.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 319456,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "6a1798813ff928bbe0635057114a97a6f58ec31b4c313d3bd67f69c7e0b0e9ca"
+    },
+    {
+      "name": "actor.graph_encoder.layers.1.psi3.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 319520,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "325d0d888b78e059166cd6769a774fbf3a88e45884ef13fe48026a5bf3c99de1"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi1.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 323616,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "f22b1ff3bbf6fd524bbd1ef8006d1ed412c3bfcaf855c1f3bb41696ddf791787"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi1.0.weight",
+      "shape": [
+        64,
+        38
+      ],
+      "dtype": "float32",
+      "byteOffset": 323872,
+      "byteLength": 9728,
+      "elementCount": 2432,
+      "sha256": "719893b632a3d4c05ba93e4e132ec7ea22f2a755ae7e3be3e26ad5198c78cfdb"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi1.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 333600,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "5c121c386749141c9d16f04a1164af7367b3fc823874d1e4b8d4b8736e63af53"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi1.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 333664,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "5b24a8b71a13cd9730acf3a4db443c2d249c69a8ba441fb9f6486356224b1c0d"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi2.0.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 337760,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "c08a24e36946f7dd29a6081bc655267904487a5ab1d122324b120072387b3389"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi2.0.weight",
+      "shape": [
+        16,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 337824,
+      "byteLength": 1024,
+      "elementCount": 256,
+      "sha256": "ee162126b272e8c3aad12ccc0a235ce0aa3cf18c77b949130d314d6201a37484"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi2.1.bias",
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "byteOffset": 338848,
+      "byteLength": 4,
+      "elementCount": 1,
+      "sha256": "adce8c00569eb64665fbe62c2b2d3cf6678f0ca378e4ea567861d8c43e72599e"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi2.1.weight",
+      "shape": [
+        1,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 338852,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "22c050f61ec5e8e0d55eee9d3970409f6985d1d97963e898c019f0cfd26c4fc3"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi3.0.bias",
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 338916,
+      "byteLength": 256,
+      "elementCount": 64,
+      "sha256": "c4e0597b52ee3d6bbeae1a23f945fba9e592370ab8a31da0f261143d00a11bf9"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi3.0.weight",
+      "shape": [
+        64,
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 339172,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "c2d8bcae87f57e9da6458ec84714c9a2e5bbebe3723b4fbfcbf2b7fa6c8ebed5"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi3.1.bias",
+      "shape": [
+        16
+      ],
+      "dtype": "float32",
+      "byteOffset": 343268,
+      "byteLength": 64,
+      "elementCount": 16,
+      "sha256": "b05982f8937719cf5b50a841302e4077fee4934b73f28770bd2535ba22d1e289"
+    },
+    {
+      "name": "actor.graph_encoder.layers.2.psi3.1.weight",
+      "shape": [
+        16,
+        64
+      ],
+      "dtype": "float32",
+      "byteOffset": 343332,
+      "byteLength": 4096,
+      "elementCount": 1024,
+      "sha256": "dc8cf6fd0a72d2cc239c9efef71fe92fe29f0fbb599033c2c5d383febd3b844b"
+    }
+  ],
+  "config": {
+    "modelType": "ppo_gnn",
+    "robotType": "single_integrator",
+    "actorActivation": "relu",
+    "actionDim": 2,
+    "historyLen": 3,
+    "observationFrameDim": 126,
+    "observationDim": 378,
+    "trainedObstacleSlots": 20,
+    "observationAdapter": "nearest-with-stable-identity-and-zero-padding",
+    "graphEncoderType": "spatio_temporal",
+    "graphBackend": "sparse",
+    "graphCoordinateFrame": "robot_body",
+    "actorHiddenDim": 256,
+    "controlHiddenDim": 256,
+    "graphHiddenDim": 64,
+    "graphLatentDim": 16,
+    "graphLayers": 3,
+    "positionScale": 20.0,
+    "velocityScale": 1.5,
+    "actionTransform": "bounds_scale_bias_of_tanh_policy_mean",
+    "actionLow": [
+      -1.5,
+      -1.5
+    ],
+    "actionHigh": [
+      1.5,
+      1.5
+    ],
+    "trainingDt": 0.1,
+    "trainingRobotRadius": 0.3,
+    "trainingGoalTolerance": 0.3,
+    "trainingGoalMinDistance": 8.0,
+    "trainingHumanRadius": 0.4
+  },
+  "source": {
+    "repository": "redacted",
+    "branch": "jax_clean_v2",
+    "referenceCommit": "2ca959c88ef9a0323f01e07e9f37172d99647144",
+    "inferenceSemanticCommit": "4921e3195621cf9f3c026e8be152ee392ae905cc",
+    "checkpoint": "analysis/ablation_data/si/single_ppo_gnn_bf010_buf000-ppo_gnn-bs4096-ep4-lr1.0e-04-ent0.01-braxppo/ckpt_17612800.pkl",
+    "checkpointFormat": "jax_diff_cvar_params_v1",
+    "checkpointStep": 17612800,
+    "checkpointByteLength": 630722,
+    "checkpointSha256": "1e82265a913c20f075ce892e4fc93490fa5f3b38f02d2bd2443526be9a3a2da2",
+    "config": "analysis/ablation_data/si/single_ppo_gnn_bf010_buf000-ppo_gnn-bs4096-ep4-lr1.0e-04-ent0.01-braxppo/config.yaml",
+    "configByteLength": 2529,
+    "configSha256": "27e41d0a70b559639a040d0e0dfd00fc006883dd954dac5a3c7521963254d5b6"
+  },
+  "generator": "tools/export_policy.py"
+}

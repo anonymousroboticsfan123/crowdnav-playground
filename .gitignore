@@ -1,0 +1,21 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+.next/
+.vinext/
+.wrangler/
+dist/
+outputs/
+work/
+*.log
+*.tsbuildinfo
+
+# Local read-only reference checkout
+/crowd_env/
